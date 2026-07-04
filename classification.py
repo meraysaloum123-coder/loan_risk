@@ -99,7 +99,7 @@ lr_model.fit(X_train_scaled, y_train)
 
 # Random Forest
 rf_model = RandomForestClassifier(n_estimators=100, random_state=42)
-rf_model.fit(X_train, y_train)
+rf_model.fit(X_train_scaled, y_train)
 
 # =========================
 # 9. Predictions
